@@ -6,7 +6,7 @@ export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 export const maxDuration = 60;
 
-const ALLOWED = new Set(['list', 'getReport', 'uploadFile', 'save', 'setStatus', 'remove', 'planSave', 'planRemove', 'setSpj', 'setPic']);
+const ALLOWED = new Set(['list', 'getReport', 'uploadFile', 'save', 'setStatus', 'remove', 'planSave', 'planRemove', 'setSpj', 'setPic', 'ndList', 'ndSave', 'ndStatus', 'ndCheck', 'ndRemove']);
 
 export async function POST(req: NextRequest) {
   if (!(await isLoggedIn())) {
