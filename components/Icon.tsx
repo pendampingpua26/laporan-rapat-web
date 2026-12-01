@@ -8,6 +8,8 @@ const P: Record<string, string> = {
   left: 'M15 18l-6-6 6-6',
   right: 'M9 18l6-6-6-6',
   check: 'M5 12l5 5 9-10',
+  mail: 'M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM22 6l-10 7L2 6',
+  mailplus: 'M12 20H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5M22 6l-10 7L2 6M19 15v6M16 18h6',
   refresh: 'M21 12a9 9 0 1 1-3-6.7M21 3v6h-6',
 };
 
