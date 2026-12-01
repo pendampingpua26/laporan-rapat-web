@@ -13,6 +13,8 @@ export type Item = {
   linkDocs: string;
   key: string;
   revisi: number;
+  spj: boolean;
+  pic: string;
   riwayat: string;
 };
 
